@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ClearChoice Design System - Coral/Cream Theme from Logo */
+
+@layer base {
+  :root {
+    /* Cream background from logo */
+    --background: 50 33% 95%;
+    --foreground: 20 10% 15%;
+
+    /* Card uses pure white for contrast */
+    --card: 0 0% 100%;
+    --card-foreground: 20 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 10% 15%;
+
+    /* Primary: Coral from logo */
+    --primary: 14 70% 58%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Lighter coral tint */
+    --secondary: 14 60% 95%;
+    --secondary-foreground: 14 70% 40%;
+
+    /* Muted: Warm gray */
+    --muted: 30 15% 93%;
+    --muted-foreground: 20 10% 45%;
+
+    /* Accent: Deeper coral for emphasis */
+    --accent: 14 75% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Success: Green for "best deal" highlights */
+    --success: 142 70% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning: Amber for cautions */
+    --warning: 38 92% 50%;
+    --warning-foreground: 20 10% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 20% 88%;
+    --input: 30 20% 88%;
+    --ring: 14 70% 58%;
+
+    --radius: 0.75rem;
+
+    /* Platform colors */
+    --platform-blinkit: 45 95% 50%;
+    --platform-zepto: 280 75% 55%;
+    --platform-instamart: 200 85% 50%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(50 33% 95%) 0%, hsl(14 60% 97%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(30 15% 98%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(14 70% 58%) 0%, hsl(14 80% 48%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 3px hsl(20 10% 15% / 0.06);
+    --shadow-md: 0 4px 12px hsl(20 10% 15% / 0.08);
+    --shadow-lg: 0 8px 24px hsl(20 10% 15% / 0.12);
+    --shadow-glow: 0 0 20px hsl(14 70% 58% / 0.25);
+  }
+
+  .dark {
+    --background: 20 15% 8%;
+    --foreground: 50 20% 95%;
+
+    --card: 20 12% 12%;
+    --card-foreground: 50 20% 95%;
+
+    --popover: 20 12% 12%;
+    --popover-foreground: 50 20% 95%;
+
+    --primary: 14 70% 60%;
+    --primary-foreground: 20 15% 8%;
+
+    --secondary: 20 15% 18%;
+    --secondary-foreground: 14 60% 80%;
+
+    --muted: 20 12% 18%;
+    --muted-foreground: 30 15% 60%;
+
+    --accent: 14 75% 55%;
+    --accent-foreground: 20 15% 8%;
+
+    --success: 142 70% 50%;
+    --success-foreground: 20 15% 8%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 20 15% 8%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 20 12% 22%;
+    --input: 20 12% 22%;
+    --ring: 14 70% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  .animate-pulse-soft {
+    animation: pulse-soft 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-soft {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+}
